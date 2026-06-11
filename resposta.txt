@@ -1,0 +1,31 @@
+Na branch master
+
+Nenhum commit ainda
+
+Arquivos não rastreados:
+
+(use "git add <arquivo>..." para incluir no que será commitado)
+
+resposta.txt
+
+Nada adicionado ao commit, mas arquivos não rastreados presentes (use "git add" para rastrear)
+
+C:\Users\ALUNO\Desktop\Listatarefas>
+diff --git a/README.md b/README.md
+index e69de29..7fd7835 100644
+--- a/README.md
++++ b/README.md
+@@ -0,0 +1 @@
++# lista de tarefas
+diff --git a/resposta.txt b/resposta.txt
+index e69de29..e43b0c9 100644
+--- a/resposta.txt
++++ b/resposta.txt
+@@ -0,0 +1,13 @@
++Na branch master
++
++Nenhum commit ainda
++
++Arquivos não rastreados:
++
++(use "git add <arquivo>..." para incluir no que será commitado)
