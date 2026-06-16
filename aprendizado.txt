@@ -1,0 +1,5 @@
+como inicializar um repositorio 
+comando mkdir 
+git config
+comando cd
+como apagar o historico do terminal (cls)q

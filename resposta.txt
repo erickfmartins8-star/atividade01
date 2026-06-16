@@ -29,3 +29,4 @@ index e69de29..e43b0c9 100644
 +Arquivos não rastreados:
 +
 +(use "git add <arquivo>..." para incluir no que será commitado)
+apresenta " remove tarefa incorreta " ,
